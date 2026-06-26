@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Somaya El-Sayed — UI/UX Designer Portfolio">
+    <title>Somaya El-Sayed | UI/UX Designer</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+    <!-- Loading Screen -->
+    <div class="loader" id="loader">
+        <div class="loader-content">
+            <div class="loader-ring"></div>
+            <p class="loader-text">Loading Portfolio...</p>
+        </div>
+    </div>
+
+    <!-- Mouse Glow -->
+    <div class="mouse-glow" id="mouseGlow"></div>
+
+    <!-- Scroll Progress -->
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+    <!-- Floating Particles -->
+    <canvas id="particlesCanvas" class="particles-canvas"></canvas>
+
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo">Somaya<span>.</span></a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#education" class="nav-link">Education</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#feedback" class="nav-link">Feedback</a></li>
+                <li><a href="#services" class="nav-link">Services</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+          <i class="fas fa-moon"></i>
+        </button>
+                <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Section 1: Home -->
+        <section id="home" class="hero section">
+            <div class="floating-shapes">
+                <div class="shape shape-1"></div>
+                <div class="shape shape-2"></div>
+                <div class="shape shape-3"></div>
+                <div class="shape shape-4"></div>
+                <div class="shape shape-5"></div>
+            </div>
+            <div class="container hero-container">
+                <div class="hero-content reveal-left">
+                    <p class="hero-greeting">Hello, I'm</p>
+                    <h1 class="hero-name">Somaya El-Sayed</h1>
+                    <p class="hero-typing"><span id="typingText"></span><span class="cursor">|</span></p>
+                    <blockquote class="hero-bio">
+                        "UI/UX Designer focused on turning complex ideas into intuitive, elegant interfaces. I combine user behavior insights with creative design to build experiences that are both functional and visually compelling."
+                    </blockquote>
+                    <div class="hero-buttons">
+                        <a href="#" class="btn btn-primary ripple">
+                            <i class="fas fa-file-alt"></i> CV
+                        </a>
+                        <a href="#projects" class="btn btn-outline ripple">
+                            <i class="fas fa-folder-open"></i> View Projects
+                        </a>
+                    </div>
+                </div>
+                <div class="hero-image reveal-right" id="heroParallax">
+                    <div class="profile-frame">
+                        <div class="profile-border"></div>
+                        <div class="profile-placeholder">
+                          
+                            <img src="assests/somayyya.jpeg">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 2: About Me -->
+        <section id="about" class="about section">
+            <div class="container">
+                <h2 class="section-title reveal">About Me</h2>
+                <div class="about-card glass reveal">
+                    <div class="about-icon"><i class="fas fa-palette"></i></div>
+                    <div class="about-text">
+                        <p>I'm <strong>Somaya El-Sayed</strong>, a UI/UX Designer passionate about creating digital experiences that are both functional and beautiful.</p>
+                        <p>I believe great design starts with understanding people—their needs, behaviors, and pain points.</p>
+                        <p>I turn complex ideas into clean, intuitive interfaces through user research and creative thinking.</p>
+                        <p>I care about every detail, from typography to interaction flow.</p>
+                        <p>Whether it's a mobile app or web platform, I design with purpose and clarity.</p>
+                        <p>For me, great design is simple, human-centered, and makes life easier.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 3: Education -->
+        <section id="education" class="education section">
+            <div class="container">
+                <h2 class="section-title reveal">Education</h2>
+                <div class="timeline-card glass reveal">
+                    <div class="timeline-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <h3>Faculty of Computers and Information</h3>
+                        <p class="timeline-university"><i class="fas fa-university"></i> Zagazig University</p>
+                        <div class="timeline-details">
+                            <span class="timeline-badge"><i class="fas fa-calendar"></i> Third Year</span>
+                            <span class="timeline-badge"><i class="fas fa-map-marker-alt"></i> GIS Department</span>
+                            <span class="timeline-badge gpa"><i class="fas fa-star"></i> GPA: 2.5</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 4: Skills -->
+        <section id="skills" class="skills section">
+            <div class="container">
+                <h2 class="section-title reveal">Skills</h2>
+                <div class="skills-grid">
+                    <div class="skill-card glass reveal">
+                        <div class="skill-header">
+                            <span class="skill-name"><i class="fas fa-sitemap"></i> Data Structures</span>
+                            <span class="skill-percent" data-target="80">0%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-width="80"></div>
+                        </div>
+                    </div>
+                    <div class="skill-card glass reveal">
+                        <div class="skill-header">
+                            <span class="skill-name"><i class="fas fa-code"></i> C++</span>
+                            <span class="skill-percent" data-target="85">0%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-width="85"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 5: Projects -->
+        <section id="projects" class="projects section">
+            <div class="container">
+                <h2 class="section-title reveal">Projects</h2>
+                <div class="projects-grid">
+                    <article class="project-card reveal">
+                        <div class="project-image">
+                            <div class="project-placeholder"><img src="assests/P1.png" alt=""></div>
+                        </div>
+                        <div class="project-info">
+                            <h3>Project Title One</h3>
+                            <p>Short caption describing the project goals and design approach.</p>
+                            <a href="#" class="btn btn-figma ripple"><i class="fab fa-figma"></i> Figma Link</a>
+                        </div>
+                    </article>
+                    <article class="project-card reveal">
+                        <div class="project-image">
+                            <div class="project-placeholder"><img src="assests/P2.png" alt=""></div>
+                        </div>
+                        <div class="project-info">
+                            <h3>Project Title Two</h3>
+                            <p>Short caption describing the project goals and design approach.</p>
+                            <a href="#" class="btn btn-figma ripple"><i class="fab fa-figma"></i> Figma Link</a>
+                        </div>
+                    </article>
+                    <article class="project-card reveal">
+                        <div class="project-image">
+                            <div class="project-placeholder"><img src="assests/p33.png" alt=""></div>
+                        </div>
+                        <div class="project-info">
+                            <h3>Project Title Three</h3>
+                            <p>Short caption describing the project goals and design approach.</p>
+                            <a href="#" class="btn btn-figma ripple"><i class="fab fa-figma"></i> Figma Link</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 6: Feedback -->
+        <section id="feedback" class="feedback section">
+            <div class="container">
+                <h2 class="section-title reveal">Client Feedback</h2>
+                <div class="testimonials-wrapper reveal">
+                    <div class="testimonials-track" id="testimonialsTrack">
+                        <div class="testimonial-card glass">
+                            <div class="testimonial-avatar"><i class="fas fa-user"></i></div>
+                            <h4>Sarah Johnson</h4>
+                            <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                            <p>"Somaya is an outstanding UI/UX designer. Her attention to detail and creativity exceeded expectations."</p>
+                        </div>
+                        <div class="testimonial-card glass">
+                            <div class="testimonial-avatar"><i class="fas fa-user"></i></div>
+                            <h4>Michael Chen</h4>
+                            <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                            <p>"Working with Somaya was a pleasure. She transformed our app into a beautiful, user-friendly experience."</p>
+                        </div>
+                        <div class="testimonial-card glass">
+                            <div class="testimonial-avatar"><i class="fas fa-user"></i></div>
+                            <h4>Emily Rodriguez</h4>
+                            <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                            <p>"Her design thinking and visual skills are exceptional. Highly recommend for any UI/UX project."</p>
+                        </div>
+                        <div class="testimonial-card glass">
+                            <div class="testimonial-avatar"><i class="fas fa-user"></i></div>
+                            <h4>David Williams</h4>
+                            <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                            <p>"Somaya delivered beyond our expectations. Professional, creative, and truly understands user needs."</p>
+                        </div>
+                        <!-- Duplicate for seamless loop -->
+                        <div class="testimonial-card glass">
+                            <div class="testimonial-avatar"><i class="fas fa-user"></i></div>
+                            <h4>Sarah Johnson</h4>
+                            <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                            <p>"Somaya is an outstanding UI/UX designer. Her attention to detail and creativity exceeded expectations."</p>
+                        </div>
+                        <div class="testimonial-card glass">
+                            <div class="testimonial-avatar"><i class="fas fa-user"></i></div>
+                            <h4>Michael Chen</h4>
+                            <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                            <p>"Working with Somaya was a pleasure. She transformed our app into a beautiful, user-friendly experience."</p>
+                        </div>
+                        <div class="testimonial-card glass">
+                            <div class="testimonial-avatar"><i class="fas fa-user"></i></div>
+                            <h4>Emily Rodriguez</h4>
+                            <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                            <p>"Her design thinking and visual skills are exceptional. Highly recommend for any UI/UX project."</p>
+                        </div>
+                        <div class="testimonial-card glass">
+                            <div class="testimonial-avatar"><i class="fas fa-user"></i></div>
+                            <h4>David Williams</h4>
+                            <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                            <p>"Somaya delivered beyond our expectations. Professional, creative, and truly understands user needs."</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 7: Services -->
+        <section id="services" class="services section">
+            <div class="container">
+                <h2 class="section-title reveal">Services</h2>
+                <div class="services-grid">
+                    <div class="service-card glass reveal">
+                        <div class="service-icon"><i class="fas fa-pencil-ruler"></i></div>
+                        <h3>UI/UX Design</h3>
+                        <p>"Designing intuitive and user-centered digital experiences."</p>
+                    </div>
+                    <div class="service-card glass reveal">
+                        <div class="service-icon"><i class="fas fa-paint-brush"></i></div>
+                        <h3>Graphic Design</h3>
+                        <p>"Creating visually appealing graphics and branding materials."</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 8: Contact -->
+        <section id="contact" class="contact section">
+            <div class="container">
+                <h2 class="section-title reveal">Contact Me</h2>
+                <div class="contact-grid">
+                    <div class="contact-card glass reveal" data-copy="somaya.elsayed@email.com">
+                        <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                        <h3>Email</h3>
+                        <p class="contact-value">somaya.elsayed@email.com</p>
+                        <button class="copy-btn ripple" aria-label="Copy email"><i class="fas fa-copy"></i> Copy</button>
+                    </div>
+                    <div class="contact-card glass reveal" data-copy="+20 123 456 7890">
+                        <div class="contact-icon"><i class="fas fa-phone"></i></div>
+                        <h3>Mobile Number</h3>
+                        <p class="contact-value">+20 123 456 7890</p>
+                        <button class="copy-btn ripple" aria-label="Copy phone"><i class="fas fa-copy"></i> Copy</button>
+                    </div>
+                    <div class="contact-card glass reveal" data-copy="linkedin.com/in/somaya-elsayed">
+                        <div class="contact-icon"><i class="fab fa-linkedin"></i></div>
+                        <h3>LinkedIn</h3>
+                        <p class="contact-value">linkedin.com/in/somaya-elsayed</p>
+                        <button class="copy-btn ripple" aria-label="Copy LinkedIn"><i class="fas fa-copy"></i> Copy</button>
+                    </div>
+                </div>
+                <div class="social-links reveal">
+                    <a href="#" class="social-icon" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="#" class="social-icon" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="social-icon" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="social-icon" aria-label="Behance"><i class="fab fa-behance"></i></a>
+                    <a href="#" class="social-icon" aria-label="Dribbble"><i class="fab fa-dribbble"></i></a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Somaya El-Sayed. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast">Copied to clipboard!</div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
